@@ -1,3 +1,3 @@
 # Welcome to the Sibyl Wiki Page!
 
-## Table of Contents
+## Sibyl aims to increase Cybersecurity Knowledge in the average person. Currently we leverage existing AI capabilities to help manage Cybersecurity Information
